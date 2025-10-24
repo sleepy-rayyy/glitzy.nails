@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glitzy Nails</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+  <div class="header-brand">
+    <img class="logo" src="LOGO.jpg" alt="Glitzy Nails Logo">
+    <h1>Glitzy Nails</h1>
+  </div>
+  <nav class="header-nav">
+    
+    <a href="#services">Services</a>
+    <a href="#gallery">Nail Extension</a>
+    <a href="#about">About us</a>
+   <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    
+    <h2>Beautiful Nails, Beautiful You</h2>
+    <p>Professional nail services to make you shine every day.</p>
+    <button id="bookBtn">Book an Appointment</button>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section id="services" class="services">
+    <h2>Our Services</h2>
+    <ul>
+      <li>Nail Extension</li>
+      <li>Gel Polish</li>
+      <li>Foot Spa</li>
+      <li>Paraffin Wax</li>
+    </ul>
+  </section>
+
+  <!-- GALLERY SECTION -->
+  <section id="gallery" class="gallery">
+    <h2>Nail Extension Designs</h2>
+    <div class="images">
+      <img src="BLACK.jpg" alt="Black Design">
+      <img src="BLUE.jpg" alt="Blue Design">
+      <img src="GREEN.jpg" alt="Green Design">
+      <img src="ORANGE.jpg" alt="Orange Design">
+      <img src="PINK.jpg" alt="Pink Design">
+      <img src="PURPLE.jpg" alt="Purple Design">
+      <img src="RED.jpg" alt="Red Design">
+      <img src="SILVER.jpg" alt="Silver Design">
+      <img src="WHITE.jpg" alt="White Design">
+      <img src="YELLOW.jpg" alt="Yellow Design">
+      <img src="1.jpg" alt="Yellow Design">
+      <img src="2.jpg" alt="Yellow Design">
+      <img src="3.jpg" alt="Yellow Design">
+      <img src="4.jpg" alt="Yellow Design">
+      <img src="5.jpg" alt="Yellow Design">
+      <img src="6.jpg" alt="Yellow Design">
+      <img src="7.jpg" alt="Yellow Design">
+      <img src="8.jpg" alt="Yellow Design">
+      <img src="9.jpg" alt="Yellow Design">
+      <img src="10.jpg" alt="Yellow Design">
+      <img src="12.jpg" alt="Yellow Design">
+      <img src="13.jpg" alt="Yellow Design">
+      <img src="14.jpg" alt="Yellow Design">
+      <img src="15.jpg" alt="Yellow Design">
+
+
+    </div>
+  </section>
+<!-- ABOUT & WHY CHOOSE US SECTION -->
+<section id="about" class="about"> 
+  <h2>About Us</h2>
+  <p>Welcome to <strong>Glitzy Nails</strong>, where your nails become a canvas of beauty, confidence, and self-expression. Founded with the passion to combine artistry and care, we believe that every manicure or pedicure should leave you feeling uplifted and radiant. At Glitzy Nails, we don’t just do nails  we craft personal statements. From classic elegance to bold extensions and trendy designs, our team is devoted to delivering services in a warm, hygienic, and welcoming atmosphere. Whether you’re here for daily elegance or special-occasion glamour, we make your nail experience seamless and memorable.</p>
+
+  <h2>Why Choose Us</h2>
+  <ul>
+    <li><strong>Personalised Attention</strong> – We know that each client is unique. That’s why we listen attentively to your style preferences and nail goals, then tailor our services accordingly.</li>
+    <li><strong>Skilled & Creative Technicians</strong> – Our technicians are experienced, continually trained, and passionate about staying ahead in nail trends and techniques.</li>
+    <li><strong>High-Quality Products & Hygiene</strong> – We use only premium nail products and maintain rigorous cleanliness standards so you can relax knowing you’re in safe hands.</li>
+    <li><strong>Relaxing, Inviting Environment</strong> – At Glitzy Nails, your visit is more than a servic it’s a pampering moment. We’ve created a serene space where you can unwind, recharge, and leave feeling your very best.</li>
+    <li><strong>Trend-Forward Designs & Customisation</strong> – From subtle chic to bold, eye-catching extensions and nail art, we deliver looks that reflect you.</li>
+    <li><strong>Commitment to Your Satisfaction</strong> – Your happiness is central to everything we do. We aim not just to meet your expectations but to exceed them.</li>
+  </ul>
+</section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p><strong>📞 Phone:</strong> 09064302120</p>
+    <p><strong>📧 Email:</strong> <a href="mailto:leijeanncastro9@gmail.com">leijeanncastro9@gmail.com</a></p>
+    <p><strong>💬 Facebook:</strong> <a href="https://facebook.com/Glitzy Nails" target="_blank">Glitzy Nails</a></p>
+  </section>
+
+  <!-- BOOKING FORM MODAL -->
+
+
+  <div id="bookingModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Book an Appointment</h2>
+      <form id="bookingForm">
+        <label>Name:</label>
+        <input type="text" placeholder="Your Name" required>
+
+        <label>Date & Time:</label>
+        <input type="datetime-local" required>
+
+        <label>Service:</label>
+        <select required>
+          <option value="">Select a Service</option>
+          <option value="Nail Extension">Nail Extension</option>
+          <option value="Gel Polish">Gel Polish</option>
+          <option value="Foot Spa">Foot Spa</option>
+          <option value="Paraffin Wax">Paraffin Wax</option>
+        </select>
+
+        <label>Message (optional):</label>
+        <textarea placeholder="Additional notes..."></textarea>
+
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    // MODAL ELEMENTS
+    const modal = document.getElementById("bookingModal");
+    const btn = document.getElementById("bookBtn");
+    const span = document.getElementsByClassName("close")[0];
+    const form = document.getElementById("bookingForm");
+
+    // OPEN MODAL
+    btn.onclick = () => {
+      modal.style.display = "block";
+    };
+
+    // CLOSE MODAL
+    span.onclick = () => {
+      modal.style.display = "none";
+    };
+
+    // CLICK OUTSIDE MODAL TO CLOSE
+    window.onclick = (event) => {
+      if (event.target == modal) {
+        modal.style.display = "none";
+      }
+    };
+
+    // SUBMIT FORM
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      alert("Thank you for booking with Athena’s Nail Studio! 💅 We'll contact you soon.");
+      modal.style.display = "none";
+      form.reset();
+    });
+  </script>
+
+</body>
+</html>

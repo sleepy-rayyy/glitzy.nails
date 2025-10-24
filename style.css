@@ -1,0 +1,312 @@
+/* ===== GENERAL STYLES ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #fff5f8;
+  color: #333;
+  line-height: 1.6;
+}
+
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #ffb6c1;
+  color: white;
+  padding: 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  
+}
+
+
+
+
+.header-brand {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  width: 60px;           /* pwede mong baguhin depende sa laki ng logo mo */
+  height: 60px;          /* tiyakin na pareho ang width at height para tuloy-bilog ang hugis */
+  border-radius: 50%;    /* ito ang key para maging bilog ang element */
+  object-fit: cover;
+   margin-right: 12px;
+}
+header h1 {
+  font-size: 2em;
+  letter-spacing: 2px;
+  margin:0%
+}
+
+
+
+.header-nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.header-nav a:hover {
+  color: #ffe6ec;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+  background: url('nails-bg.jpg') center/cover no-repeat;
+  text-align: center;
+  padding: 100px 20px;
+  color: #fff;
+  background-color: #e75480; 
+}
+
+.hero h2 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.2em;
+  margin-bottom: 20px;
+}
+
+.hero button {
+  background-color: #fff;
+  color: #e75480;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.hero button:hover {
+  background-color: #ffe6ec;
+}
+
+/* ===== SERVICES SECTION ===== */
+.services {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.services h2 {
+  color: #e75480;
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+
+.services ul {
+  list-style: none;
+  display: inline-block;
+  text-align: left;
+}
+
+.services li {
+  background-color: #ffe6ec;
+  margin: 10px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 1.1em;
+}
+
+/* ===== GALLERY SECTION ===== */
+.gallery {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #fff;
+}
+
+.gallery h2 {
+  color: #e75480;
+  font-size: 2em;
+  margin-bottom: 30px;
+}
+
+.gallery .images {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* ===== CONTACT SECTION ===== */
+.contact {
+  background-color: #ffe6ec;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.contact h2 {
+  color: #e75480;
+  font-size: 2em;
+  margin-bottom: 15px;
+}
+
+.contact p {
+  font-size: 1.1em;
+  margin: 8px 0;
+}
+
+.contact a {
+  color: #e75480;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}
+.about {
+  padding: 60px 20px;
+  max-width: 800px;
+  margin: 0% auto;
+  background-color: #fff;
+  text-align: left;
+}
+
+.about h2 {
+  color: #e75480;
+  font-size: 2em;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.about p {
+  font-size: 1.1em;
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+.about ul {
+  list-style-type: disc;
+  padding-left: 40px;  
+}
+
+.about ul li {
+  background-color: #ffe6ec;
+  margin: 10px 0;
+  padding: 15px 20px;
+  border-radius: 10px;
+}
+html {
+  scroll-behavior: smooth;
+
+  scroll-padding-top: 80px;
+
+}
+
+/* ===== FOOTER (OPTIONAL) ===== */
+footer {
+  background-color: #e75480;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+}
+
+/* ===== MODAL (BOOKING FORM) ===== */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 10;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.6);
+}
+
+.modal-content {
+  background-color: #fff;
+  margin: 10% auto;
+  padding: 30px;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 400px;
+  text-align: left;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+  position: relative;
+}
+
+.close {
+  color: #888;
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.close:hover {
+  color: #000;
+}
+
+.modal-content h2 {
+  text-align: center;
+  color: #e75480;
+  margin-bottom: 20px;
+}
+
+.modal-content input,
+.modal-content select,
+.modal-content textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1em;
+}
+
+.modal-content button {
+  width: 100%;
+  padding: 10px;
+  background-color: #e75480;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.modal-content button:hover {
+  background-color: #d63a68;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .hero h2 {
+    font-size: 2em;
+  }
+  header h1 {
+    font-size: 1.5em;
+  }
+  .gallery .images {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  }
+}
